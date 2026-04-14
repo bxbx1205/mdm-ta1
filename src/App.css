@@ -56,6 +56,10 @@
   color: #c49cff;
 }
 
+.nav-links a.active {
+  color: #c49cff;
+}
+
 .hamburger {
   display: none;
   flex-direction: column;
@@ -112,6 +116,13 @@
   line-height: 1.7;
 }
 
+.cta-group {
+  display: flex;
+  justify-content: center;
+  gap: 0.9rem;
+  flex-wrap: wrap;
+}
+
 .cta-btn {
   display: inline-block;
   padding: 0.8rem 2.8rem;
@@ -136,9 +147,159 @@
   border-color: rgba(255, 255, 255, 0.3);
 }
 
+.cta-btn-alt {
+  background: rgba(155, 89, 182, 0.2);
+  border-color: rgba(196, 156, 255, 0.45);
+}
+
+.cta-btn-alt:hover {
+  background: rgba(155, 89, 182, 0.35);
+}
+
 .section {
   position: relative;
   padding: 5rem 8%;
+  scroll-margin-top: 92px;
+}
+
+.route-section {
+  min-height: 100vh;
+  padding-top: 8.5rem;
+}
+
+.home-overview {
+  padding-top: 3rem;
+  padding-bottom: 5.5rem;
+}
+
+.route-note {
+  max-width: 760px;
+  margin: 0 auto 2rem;
+  text-align: center;
+  color: rgba(255, 255, 255, 0.76);
+  line-height: 1.75;
+}
+
+.subsection-title {
+  font-size: 1.45rem;
+  font-weight: 600;
+  text-align: center;
+  margin: 2rem auto 1rem;
+}
+
+.detail-grid {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.2rem;
+}
+
+.detail-card {
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: rgba(0, 0, 0, 0.26);
+  backdrop-filter: blur(9px);
+  -webkit-backdrop-filter: blur(9px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.22);
+  padding: 1.35rem 1.45rem;
+}
+
+.detail-card h2 {
+  font-size: 1.06rem;
+  font-weight: 600;
+  margin-bottom: 0.8rem;
+}
+
+.detail-card h3 {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #dcb9ff;
+  margin-bottom: 0.45rem;
+}
+
+.detail-card p {
+  color: rgba(255, 255, 255, 0.74);
+  line-height: 1.68;
+}
+
+.detail-list {
+  display: grid;
+  gap: 0.55rem;
+  padding-left: 1.15rem;
+  color: rgba(255, 255, 255, 0.76);
+  line-height: 1.6;
+}
+
+.detail-list.numbered {
+  list-style: decimal;
+}
+
+.compact-list {
+  gap: 0.4rem;
+}
+
+.tag-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+}
+
+.route-card h3 {
+  font-size: 1.05rem;
+  margin-bottom: 0.55rem;
+  color: #f2dfff;
+}
+
+.route-card p {
+  margin-bottom: 1rem;
+}
+
+.route-jump-link {
+  display: inline-block;
+  color: #dcb9ff;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.route-jump-link:hover {
+  color: #ffffff;
+}
+
+.timeline-list {
+  max-width: 980px;
+  margin: 1rem auto 0;
+  display: grid;
+  gap: 0.85rem;
+}
+
+.timeline-item {
+  display: grid;
+  grid-template-columns: 150px 1fr;
+  gap: 0.85rem;
+  align-items: start;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 14px;
+  background: rgba(0, 0, 0, 0.22);
+  padding: 0.9rem;
+}
+
+.timeline-meta {
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #cda2ff;
+}
+
+.timeline-content h3 {
+  font-size: 1rem;
+  margin-bottom: 0.32rem;
+}
+
+.timeline-content p {
+  color: rgba(255, 255, 255, 0.74);
+  line-height: 1.65;
 }
 
 .section-title {
@@ -204,6 +365,18 @@
   margin: 0 auto;
 }
 
+.skill-groups {
+  max-width: 1100px;
+  margin: 0 auto 1.2rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.2rem;
+}
+
+.skill-group p {
+  margin-bottom: 0.95rem;
+}
+
 .skill-chip {
   padding: 0.55rem 1.4rem;
   border-radius: 50px;
@@ -233,6 +406,10 @@
   gap: 1.8rem;
   max-width: 1050px;
   margin: 0 auto;
+}
+
+.detailed-projects-grid {
+  align-items: stretch;
 }
 
 .project-card {
@@ -293,6 +470,32 @@
   flex-grow: 1;
 }
 
+.detailed-project-card p {
+  flex-grow: 0;
+  margin-bottom: 0.95rem;
+}
+
+.project-summary {
+  color: rgba(255, 255, 255, 0.78);
+}
+
+.project-block {
+  margin-bottom: 0.9rem;
+}
+
+.project-block h4 {
+  font-size: 0.84rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #d8b2ff;
+  margin-bottom: 0.32rem;
+}
+
+.project-tags {
+  margin-bottom: 1rem;
+}
+
 .project-links {
   display: flex;
   gap: 1rem;
@@ -324,6 +527,55 @@
   max-width: 550px;
   margin: 0 auto;
   padding: 2.5rem;
+}
+
+.contact-grid {
+  max-width: 1050px;
+  margin: 0 auto 1.2rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1rem;
+}
+
+.contact-method-card {
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: rgba(0, 0, 0, 0.26);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.2);
+  padding: 1.1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  transition: transform 0.25s, border-color 0.25s;
+}
+
+.contact-method-card:hover {
+  transform: translateY(-2px);
+  border-color: rgba(196, 156, 255, 0.45);
+}
+
+.contact-method-label {
+  font-size: 0.74rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: rgba(255, 255, 255, 0.62);
+}
+
+.contact-method-value {
+  font-size: 0.98rem;
+  color: #ffffff;
+}
+
+.contact-method-note {
+  font-size: 0.86rem;
+  color: rgba(255, 255, 255, 0.72);
+  line-height: 1.6;
+}
+
+.contact-detail-grid {
+  margin-bottom: 1.5rem;
 }
 
 .contact-info {
@@ -374,6 +626,96 @@
   color: rgba(255, 255, 255, 0.4);
   font-size: 0.85rem;
   border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.work-intro {
+  max-width: 760px;
+  margin: 0 auto 2rem;
+  color: rgba(255, 255, 255, 0.74);
+  line-height: 1.7;
+  text-align: center;
+}
+
+.work-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.2rem;
+}
+
+.work-card {
+  padding: 1.5rem;
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: rgba(0, 0, 0, 0.28);
+  backdrop-filter: blur(9px);
+  -webkit-backdrop-filter: blur(9px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.22);
+}
+
+.work-card h2 {
+  font-size: 1.15rem;
+  margin-bottom: 0.7rem;
+}
+
+.work-card p {
+  color: rgba(255, 255, 255, 0.72);
+  line-height: 1.65;
+  margin-bottom: 1.25rem;
+}
+
+.work-case-card h2 {
+  margin-bottom: 0.45rem;
+}
+
+.work-case-card > p {
+  margin-bottom: 0.9rem;
+}
+
+.work-split {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.7rem;
+  margin: 0 0 1rem;
+}
+
+.work-split div {
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  background: rgba(0, 0, 0, 0.22);
+  padding: 0.7rem;
+}
+
+.work-split p {
+  margin-bottom: 0;
+  font-size: 0.88rem;
+}
+
+.work-process-card {
+  max-width: 980px;
+  margin: 1.35rem auto 0;
+}
+
+.work-meta {
+  color: rgba(255, 255, 255, 0.65);
+  font-size: 0.85rem;
+  margin-bottom: 1rem;
+}
+
+.work-link {
+  display: inline-block;
+  padding: 0.5rem 1.1rem;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: #f3e8ff;
+  background: rgba(155, 89, 182, 0.27);
+  border: 1px solid rgba(196, 156, 255, 0.45);
+  transition: all 0.25s ease;
+}
+
+.work-link:hover {
+  background: rgba(155, 89, 182, 0.4);
+  border-color: rgba(196, 156, 255, 0.65);
 }
 
 @media (max-width: 768px) {
@@ -438,8 +780,41 @@
     font-size: 0.9rem;
   }
 
+  .cta-group {
+    gap: 0.7rem;
+  }
+
   .section {
     padding: 3.5rem 5%;
+  }
+
+  .home-overview {
+    padding-top: 2.2rem;
+  }
+
+  .detail-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .timeline-item {
+    grid-template-columns: 1fr;
+    gap: 0.55rem;
+  }
+
+  .timeline-meta {
+    font-size: 0.76rem;
+  }
+
+  .skill-groups {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .work-split {
+    grid-template-columns: 1fr;
   }
 
   .section-title {
@@ -502,6 +877,10 @@
     font-size: 0.78rem;
     padding: 1.2rem;
   }
+
+  .route-section {
+    padding-top: 7.5rem;
+  }
 }
 
 @media (max-width: 480px) {
@@ -522,12 +901,33 @@
     line-height: 1.6;
   }
 
+  .cta-group {
+    width: 100%;
+  }
+
+  .cta-group .cta-btn {
+    width: 100%;
+    text-align: center;
+  }
+
   .section {
     padding: 3rem 4%;
   }
 
   .section-title {
     font-size: 1.4rem;
+  }
+
+  .route-note {
+    font-size: 0.9rem;
+  }
+
+  .detail-card {
+    padding: 1.05rem;
+  }
+
+  .subsection-title {
+    font-size: 1.2rem;
   }
 
   .about-card {
@@ -558,6 +958,10 @@
   .social-links a {
     padding: 0.45rem 1rem;
     font-size: 0.8rem;
+  }
+
+  .route-section {
+    padding-top: 7rem;
   }
 }
 
